@@ -31,3 +31,16 @@ Explore articles and resources on DNS security, DNS firewalls, and security doma
 - [DNS and Firewall Page (Rentry)](https://rentry.co/sdn9qezs)
 - [Domain Name System Security: What Is DNS Security and How Does It Work?](https://write.as/oudgvczfg1gii.md)
 - [DNS Security Insights on CodePen](https://codepen.io/dns-security-insights)
+
+### More DNS Security Profiles and Guides
+
+- [StackBlitz profile](https://stackblitz.com/@dns-security-insights)
+- [CodeSandbox profile](https://codesandbox.io/u/dns-security-insights)
+- [LeetCode profile](https://leetcode.com/u/dns-security-insights/)
+- [Observable guide: protective DNS, DNSSEC and encrypted DNS](https://observablehq.com/@dns-security-insights/security-domain-name-protective-dns-dnssec-and-encrypted-dns)
+- [Devpost profile](https://devpost.com/dns-security-insights)
+- [JSBin guide: protective DNS](https://output.jsbin.com/golikih)
+- [freeCodeCamp profile](https://www.freecodecamp.org/fcc-eec85139-a47c-49ef-9925-d980cbd88aa1)
+- [Frontend Mentor profile](https://www.frontendmentor.io/profile/dns-security-insights)
+- [Scrimba profile](https://scrimba.com/@dns-security-insights)
+- [CSSBattle profile](https://cssbattle.dev/player/fSUKYglE2pQSyPrPKxJVPOyDARw2)
