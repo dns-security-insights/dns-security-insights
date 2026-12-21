@@ -44,3 +44,19 @@ Explore articles and resources on DNS security, DNS firewalls, and security doma
 - [Frontend Mentor profile](https://www.frontendmentor.io/profile/dns-security-insights)
 - [Scrimba profile](https://scrimba.com/@dns-security-insights)
 - [CSSBattle profile](https://cssbattle.dev/player/fSUKYglE2pQSyPrPKxJVPOyDARw2)
+
+
+## More DNS Security Profiles and Guides
+
+- [DNS Security Insights on Bitbucket](https://bitbucket.org/dns-security-insights/dns-security-insights/src/main/)
+- [DNS Security Insights: Protecting a Security Domain (GeeksforGeeks)](https://www.geeksforgeeks.org/connect/post/201987/dns-security-insights-protecting-a-security-domain)
+- [DNS Security Insights on Flipboard](https://flipboard.com/@techvox/dns-security-insights-dqkt3cmgy)
+- [TechVox on Gravatar](https://gravatar.com/techvox09)
+- [TechVox on Gumroad](https://techvox.gumroad.com/)
+- [DNS Security Insights on Framer](https://dns-security-insights.framer.website/)
+- [DNS Security Insights on Beacons](https://beacons.ai/dnssecurityinsights)
+- [DNS Security Insights on Plunker](https://plnkr.co/users/dns_security_insights/plunks)
+- [DNS Security Insights on 500px](https://500px.com/p/dnssecurityinsights)
+- [DNS Security Insights on Airtable](https://airtable.com/appeOkeyeHcfJtICh/shrQx8mcQMzLRCpbX)
+- [Fortinet FortiGate FG-60F Review (ServeTheHome)](https://www.servethehome.com/fortinet-fortigate-fg-60f-review-a-bigger-gateway-firewall/)
+- [ISPs, Governments and DNS over HTTPS (CNX Software)](https://www.cnx-software.com/2019/10/02/isps-and-governments-dont-seem-to-like-security-and-privacy-enhancing-dns-over-https-doh/)
