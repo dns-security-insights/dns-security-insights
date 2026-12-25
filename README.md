@@ -60,3 +60,21 @@ Explore articles and resources on DNS security, DNS firewalls, and security doma
 - [DNS Security Insights on Airtable](https://airtable.com/appeOkeyeHcfJtICh/shrQx8mcQMzLRCpbX)
 - [Fortinet FortiGate FG-60F Review (ServeTheHome)](https://www.servethehome.com/fortinet-fortigate-fg-60f-review-a-bigger-gateway-firewall/)
 - [ISPs, Governments and DNS over HTTPS (CNX Software)](https://www.cnx-software.com/2019/10/02/isps-and-governments-dont-seem-to-like-security-and-privacy-enhancing-dns-over-https-doh/)
+
+
+## Updated 25 December 2026 — More DNS Security Resources
+
+- [Brownbook: DNS Security Insights business listing](https://www.brownbook.net/business/56496321/dns-security-insights-secure-domains)
+- [SlugPost: SecureServerCDN DNS explained](https://slugpost.com/secureservercdn-net-dns-explained-20261223)
+- [Deed: DNS security resource page](https://crisp-pine-kdcz.deed.page/)
+- [Start.me: DNS resources](https://start.me/p/y9oGX2/dns-resources)
+- [Graph.org: DNS hardening checklist for CDN-backed websites](https://graph.org/DNS-Hardening-Checklist-for-CDN-Backed-Websites-12-24)
+- [Txt.sbs: DNS security notes](https://txt.sbs/g1QKq)
+- [Board.net: DNS and CDN security insights](https://board.net/p/dns-cdn-security-insights-dubai-2026)
+- [Lucid: DNS security resource](https://lucid.page/copper-lawyer-epc860xn)
+- [Markdown.page: DNS security notes](https://markdown.page/1H4tU-YT)
+- [Notesh: DNS security notes](https://notesh.ink/sh/E9zGO8)
+- [SharePad: DNS and CDN security notes, TTL strategy](https://www.sharepad.in/n/dns-and-cdn-security-notes-from-dubai/ttl-strategy-without-guesswork)
+- [Yeet.md: DNS security notes](https://yeet.md/s/NuXtqkUZ)
+- [HTMLDrop: DNS security resource](https://htmldrop.com/BFeKo7Ozgwip)
+- [Stub.page: DNS monitoring beside uptime monitoring](https://stub.page/dns-monitoring-belongs-beside-uptime-monitoring-wqbdpf)
